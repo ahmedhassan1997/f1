@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>project</title>
+    <!-- style -->
+    <link rel="stylesheet" href="../style/css.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap"
+      rel="stylesheet"
+    />
+    <!-- icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+
+  <body dir="rtl">
+    <!-- الطبقة العلوية -->
+    <section class="main" dir="rtl">
+      <div class="navbar">
+        <div class="header">
+          <ul>
+            <li><a href="#"> الصفحة الرئيسية </a></li>
+            <li><a href="#menu"> المنتجات </a></li>
+            <li><a href="#offer"> العروض </a></li>
+            <li><a href="#footer"> اتصل بنا </a></li>
+          </ul>
+        </div>
+
+        <div class="logo">
+          <h3>الديكور <span> للأثاث </span></h3>
+        </div>
+      </div>
+
+      <!-- الواجهة الامامية -->
+      <div class="home">
+        <div class="title">
+          <h3>جهز منزلك بتكلفة أقل مع اثاثنا</h3>
+          <p>
+            لدينا مجموعة كبيرة من الأرائك والكراسي والطاولات والمزيد. اتصل بنا
+            اليوم لنرى كيف يمكننا مساعدتك في توفير المال وتوجد ايضا خدمة التوصيل
+            المجاني لمناطق بغداد
+          </p>
+          <a href="#">اطلب الان</a>
+        </div>
+        <div class="pictre">
+          <img src="../img/home.png" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <!-- المنتجات -->
+
+    <section class="cards">
+      <div class="cards_title" id="menu">
+        <h2>قائمة المنتجات</h2>
+      </div>
+      <div class="btn_top">
+        <li class="active" onclick="filterProduct('all')">جميع المنتجات</li>
+        <li onclick="filterProduct('chairs')">كراسي</li>
+        <li onclick="filterProduct('room-furniture')">تخم</li>
+        <li onclick="filterProduct('dining-table')">ميز طعام</li>
+        <li onclick="filterProduct('watches')">ساعات</li>
+      </div>
+
+      <div class="container">
+        <div class="main_card" data-category="watches">
+          <div class="img_card">
+            <img src="../img/clock1.png" alt="" />
+          </div>
+          <div class="title_card">
+            <h2>ساعة ماركة</h2>
+          </div>
+          <div class="subheading">
+            <h6>ساعة بجميع الالوان مع خدمة توصيل</h6>
+          </div>
+          <div class="price_card">$20</div>
+          <div class="star_card">
+            <i class="fa-solid fa-star-half-stroke"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+
+          <div class="add_card">
+            <a href="#"> اطلب الان </a>
+          </div>
+        </div>
+
+        <div class="main_card" data-category="dining-table">
+          <div class="img_card">
+            <img src="../img/drum.png" alt="" />
+          </div>
+          <div class="title_card">
+            <h2>ساعة ماركة</h2>
+          </div>
+          <div class="subheading">
+            <h6>ميز طعام بجميع الالوان مع خدمة توصيل</h6>
+          </div>
+          <div class="price_card">$50</div>
+          <div class="star_card">
+            <i class="fa-solid fa-star-half-stroke"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+
+          <div class="add_card">
+            <a href="#"> اطلب الان </a>
+          </div>
+        </div>
+
+        <div class="main_card" data-category="room-furniture">
+          <div class="img_card">
+            <img src="../img/chair.png" alt="" />
+          </div>
+          <div class="title_card">
+            <h2>تخم ايطالي</h2>
+          </div>
+          <div class="subheading">
+            <h6>تخم ايطالي بجميع الالوان مع خدمة توصيل</h6>
+          </div>
+          <div class="price_card">$140</div>
+          <div class="star_card">
+            <i class="fa-solid fa-star-half-stroke"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+
+          <div class="add_card">
+            <a href="#"> اطلب الان </a>
+          </div>
+        </div>
+
+        <div class="main_card" data-category="chairs">
+          <div class="img_card">
+            <img src="../img/chair2.png" alt="" />
+          </div>
+          <div class="title_card">
+            <h2>كرسي العاب</h2>
+          </div>
+          <div class="subheading">
+            <h6>كرسي العاب بجميع الالوان مع خدمة توصيل</h6>
+          </div>
+          <div class="price_card">$60</div>
+          <div class="star_card">
+            <i class="fa-solid fa-star-half-stroke"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+
+          <div class="add_card">
+            <a href="#"> اطلب الان </a>
+          </div>
+        </div>
+
+        <div class="main_card" data-category="dining-table">
+          <div class="img_card">
+            <img src="../img/table-chair.png" alt="" />
+          </div>
+          <div class="title_card">
+            <h2>ميز طعام</h2>
+          </div>
+          <div class="subheading">
+            <h6>ميز طعام بجميع الالوان مع خدمة توصيل</h6>
+          </div>
+          <div class="price_card">$40</div>
+          <div class="star_card">
+            <i class="fa-solid fa-star-half-stroke"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+
+          <div class="add_card">
+            <a href="#"> اطلب الان </a>
+          </div>
+        </div>
+
+        <div class="main_card" data-category="watches">
+          <div class="img_card">
+            <img src="../img/clock2.png" alt="" />
+          </div>
+          <div class="title_card">
+            <h2>ساعة ماركة</h2>
+          </div>
+          <div class="subheading">
+            <h6>ساعة بجميع الالوان مع خدمة توصيل</h6>
+          </div>
+          <div class="price_card">$15</div>
+          <div class="star_card">
+            <i class="fa-solid fa-star-half-stroke"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+
+          <div class="add_card">
+            <a href="#"> اطلب الان </a>
+          </div>
+        </div>
+
+        <div class="main_card" data-category="room-furniture">
+          <div class="img_card">
+            <img src="../img/home.png" alt="" />
+          </div>
+          <div class="title_card">
+            <h2>تخم اسباني</h2>
+          </div>
+          <div class="subheading">
+            <h6>تخم اسباني بجميع الالوان مع خدمة توصيل</h6>
+          </div>
+          <div class="price_card">$70</div>
+          <div class="star_card">
+            <i class="fa-solid fa-star-half-stroke"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+
+          <div class="add_card">
+            <a href="#"> اطلب الان </a>
+          </div>
+        </div>
+
+        <div class="main_card" data-category="chairs">
+          <div class="img_card">
+            <img src="../img/chairs.png" alt="" />
+          </div>
+          <div class="title_card">
+            <h2>كراسي خشبية</h2>
+          </div>
+          <div class="subheading">
+            <h6>كراسي خشبية بجميع الالوان مع خدمة توصيل</h6>
+          </div>
+          <div class="price_card">$58</div>
+          <div class="star_card">
+            <i class="fa-solid fa-star-half-stroke"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+
+          <div class="add_card">
+            <a href="#"> اطلب الان </a>
+          </div>
+        </div>
+
+        <div class="main_card" data-category="room-furniture">
+          <div class="img_card">
+            <img src="../img/chair4 .png" alt="" />
+          </div>
+          <div class="title_card">
+            <h2>تخم ماركة</h2>
+          </div>
+          <div class="subheading">
+            <h6>تخم ماركة بجميع الالوان</h6>
+          </div>
+          <div class="price_card">$45</div>
+          <div class="star_card">
+            <i class="fa-solid fa-star-half-stroke"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+
+          <div class="add_card">
+            <a href="#"> اطلب الان </a>
+          </div>
+        </div>
+
+        <div class="main_card" data-category="watches">
+          <div class="img_card">
+            <img src="../img/clock3.png" alt="" />
+          </div>
+          <div class="title_card">
+            <h2>ساعة ايطالية</h2>
+          </div>
+          <div class="subheading">
+            <h6>متوفرة بالوانها مع خدمة توصيل</h6>
+          </div>
+          <div class="price_card">$20</div>
+          <div class="star_card">
+            <i class="fa-solid fa-star-half-stroke"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+
+          <div class="add_card">
+            <a href="#"> اطلب الان </a>
+          </div>
+        </div>
+
+        <div class="main_card" data-category="room-furniture">
+          <div class="img_card">
+            <img src="../img/chair3.png" alt="" />
+          </div>
+          <div class="title_card">
+            <h2>تخم تركي</h2>
+          </div>
+          <div class="subheading">
+            <h6>تخم تركي حديث متوفر توصيل مجاني</h6>
+          </div>
+          <div class="price_card">$40</div>
+          <div class="star_card">
+            <i class="fa-solid fa-star-half-stroke"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+
+          <div class="add_card">
+            <a href="#"> اطلب الان </a>
+          </div>
+        </div>
+
+        <div class="main_card" data-category="dining-table">
+          <div class="img_card">
+            <img src="../img/chair5.png" alt="" />
+          </div>
+          <div class="title_card">
+            <h2>ميز طعام هولندي</h2>
+          </div>
+          <div class="subheading">
+            <h6>مبز طعام بجميع الالوان مع خدمة توصيل</h6>
+          </div>
+          <div class="price_card">$30</div>
+          <div class="star_card">
+            <i class="fa-solid fa-star-half-stroke"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+
+          <div class="add_card">
+            <a href="#"> اطلب الان </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- العروض -->
+
+    <section class="offers" id="offer">
+      <div class="offer_title">
+        <h2>عروض اخرى</h2>
+      </div>
+      <div class="offers-card">
+        <div class="offer-card">
+          <img src="../img/rachel-claire1.jpg" alt="" />
+          <span>اضغط لمعرفة التفاصيل </span>
+        </div>
+
+        <div class="offer-card">
+          <img src="../img/heyho2.jpg" alt="" />
+          <span>اضغط لمعرفة التفاصيل </span>
+        </div>
+
+        <div class="offer-card">
+          <img src="../img/heyho4.jpg" alt="" />
+          <span>اضغط لمعرفة التفاصيل </span>
+        </div>
+
+        <div class="offer-card">
+          <img src="../img/rachel-claire.jpg" alt="" />
+          <span>اضغط لمعرفة التفاصيل </span>
+        </div>
+
+        <div class="offer-card">
+          <img src="../img/charlotte-may.jpg" alt="" />
+          <span>اضغط لمعرفة التفاصيل </span>
+        </div>
+
+        <div class="offer-card">
+          <img src="../img/heyho.jpg" alt="" />
+          <span>اضغط لمعرفة التفاصيل </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- الذيل -->
+    <hr />
+    <footer class="footer" id="footer">
+      <div class="footer-title">
+        <h4>زورونا على مواقع التواصل الاجتماعي</h4>
+      </div>
+      <div class="footer-social">
+        <i class="fa-brands fa-linkedin"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-facebook"></i>
+      </div>
+      <div class="copyright">
+        <span> design:Ahmed Hassan </span>
+      </div>
+    </footer>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="../js/index.js"></script>
+  </body>
+</html>
